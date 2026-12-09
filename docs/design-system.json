@@ -844,6 +844,30 @@
       "action": "Stops the answer being written; when the answer ends or stops, the voice switch returns. Typing during the answer shows the send button.",
       "decidedBy": "조가은",
       "date": "2026-11-03"
+    },
+    "radius.nested": {
+      "status": "confirmed",
+      "scope": "New nested compositions; preserve approved component radii",
+      "source": "https://www.instagram.com/reel/DgVq7kDSK1N/",
+      "principles": [
+        "카드 안 버튼·입력창처럼 같은 모서리 근처에 중첩된 요소는 각각의 반경만 보지 않고 두 곡선 사이 여백의 균형을 확인합니다. 가까운 간격에서는 바깥·안쪽 곡선의 중심이 맞는 동심원 관계를 제작 기준으로 사용합니다.",
+        "계산 출발점은 안쪽 반경 = 바깥 반경 − 두 외곽 경계 사이 거리입니다. CSS에서 부모 테두리 안쪽부터 padding을 주는 구조라면 거리는 부모 border 두께 + padding입니다. 예: 바깥 12px − 테두리 1px − 패딩 4px = 안쪽 7px. Figma에서는 실제 경계 간 거리를 확인하고, 이미 거리에 포함된 테두리를 다시 빼지 않습니다.",
+        "이 계산을 넓은 간격까지 기계적으로 적용하지 않습니다. 릴스는 안쪽 반경이 바깥 반경의 절반보다 작아지는 구간에서 절반 수준으로 완충하고, 더 멀어지면 내부 컨트롤 자체 반경으로 돌아가는 광학 보정을 설명합니다. 이는 참고 방식이며 모든 요소에 적용하는 표준 공식이나 새 토큰이 아닙니다.",
+        "우리 시스템에서는 기존 컴포넌트의 확정 반경을 우선합니다. 새 중첩 구성을 설계할 때만 위 관계를 검토하고 허용된 반경 토큰에서 선택합니다. 계산 예시 7px·절반값 6px을 공통 토큰으로 추가하거나 기존 버튼 반경을 화면별로 덮어쓰지 않습니다. 충돌하면 부모 반경·안쪽 간격·컴포넌트 조합을 검토하고 필요한 예외를 기록합니다.",
+        "Pill·원형, 비대칭 여백, 서로 크기가 다른 모서리, 이미지 마스크에는 같은 식을 일괄 강제하지 않습니다. 검수는 실제 크기에서 좁은·넓은 간격, 테두리 유무, 선택·포커스 상태를 비교하고 곡선 주변 여백과 잘림을 확인합니다."
+      ],
+      "referenceOnly": {
+        "concentricFormula": "innerRadius = outerRadius - edgeDistance",
+        "cssEdgeDistance": "parent border width + padding (do not double-count)",
+        "examplePx": {
+          "outerRadius": 12,
+          "border": 1,
+          "padding": 4,
+          "innerRadius": 7
+        },
+        "wideGapOpticalGuidance": "Half the outer radius as a buffer, then return toward the control own radius as separation grows. No universal interpolation formula is specified."
+      },
+      "tokenPolicy": "Use approved radius tokens; do not create 6px/7px tokens from examples; no per-screen override of confirmed control radii."
     }
   },
   "constraints": [
