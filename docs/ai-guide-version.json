@@ -1,0 +1,13 @@
+{
+  "version": "7952c88a226ae9af",
+  "sources": [
+    "guide.md",
+    "design-system.json",
+    "tokens.json",
+    "project-theme.json",
+    "library.json",
+    "character-images.md",
+    "og-images.md"
+  ],
+  "guide": "llms-full.md"
+}

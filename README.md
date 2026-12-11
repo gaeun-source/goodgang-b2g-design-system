@@ -38,3 +38,11 @@ python3 -m http.server 8000 --directory docs
 - 브라우저에 저장된 팔레트 편집값은 브라우저별 localStorage 값입니다. 기본 테마를 영구 변경하려면 소스를 수정해야 합니다.
 
 이 저장소는 공개된 사이트 소스를 옮긴 것입니다. Figma에서만 수정한 내용은 자동 동기화되지 않습니다.
+
+## AI에게 주소만 전달할 때
+
+사이트 첫머리와 llms.txt가 `llms-full.md` 전체 읽기를 안내합니다. 외부 AI에 읽기를 강제하는 웹 표준은 없으므로 자동 탐색 경로와 적용 확인 양식으로 지원합니다.
+
+통합본은 `node scripts/generate-ai-guide.mjs`로 생성합니다. `guide.md`, `design-system.json`, `tokens.json`, `project-theme.json`, `library.json`, 캐릭터·OG 가이드를 수정한 뒤 실행하세요. 생성된 MD를 직접 수정하지 않습니다. GitHub Actions는 main의 매 배포 전에 같은 생성기를 실행하므로 Pages 통합본은 원본과 함께 갱신됩니다. 로컬에서 생성한 파일은 커밋할 수 있지만, 배포 시 원본 기준으로 다시 생성합니다.
+
+`ai-guide-version.json`의 해시는 원본 내용 기준입니다. 전체 파일의 마지막 END 표시까지 읽었는지 확인하고, 작업 전에 대상 규칙과 토큰을 구체적으로 보고하게 하세요. 통합본의 컴포넌트 색인은 모든 상태 이름과 연결 토큰을 포함하며 원본 마크업·SVG는 해당 작업 때 추가로 읽습니다.

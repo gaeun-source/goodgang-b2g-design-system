@@ -1,3 +1,15 @@
+# AI 필수 읽기 경로
+
+사이트 주소만 전달받았다면 먼저 [AI 통합 명세 전체](https://gaeun-source.github.io/goodgang-b2g-design-system/llms-full.md)를 마지막 END 표시까지 읽습니다. 이 파일은 탐색용 목차이며 통합 명세를 대체하지 않습니다.
+
+통합 MD에는 가이드 전체, 구조화된 규칙, 현재 토큰, 프로젝트 설정, 모든 실사용 컴포넌트의 상태·토큰 색인, 캐릭터·OG 가이드가 포함됩니다. 원본 HTML/SVG/CSS는 작업 대상에 한해 추가 확인합니다.
+
+구현 전에 읽은 명세 버전, 대상 컴포넌트와 상태, 적용 규칙 키·토큰, 확정값·예외, 충돌·미확인 범위를 보고하세요. 일부만 읽었으면 그 범위를 명시합니다. 일반적인 UI 관습이나 문서 사이트 스타일로 명세를 대체하지 않습니다.
+
+[버전 정보](https://gaeun-source.github.io/goodgang-b2g-design-system/ai-guide-version.json)
+
+---
+
 # 굳갱랩스 B2G 디자인 시스템
 
 ## 문서 수정 권한
