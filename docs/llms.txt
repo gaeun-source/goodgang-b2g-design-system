@@ -84,9 +84,9 @@
 | 안전 영역, Safari | 안전 영역 배치, 모바일 Safari | layout.safeArea |
 | 검수 방법 | 화면 테스트 기준, 구현 검수와 사용 방법 | implementationReport |
 
-## 애니메이션 참고
+## 애니메이션·인터랙션 참고
 
-- [Motion Brew · 애니메이션 교과서](https://motion-brew.com/mcp): UI 모션 구현 예시. 적용 범위는 통합 MD의 `referencePolicy.animationReference` 참조.
+- [Motion Brew · 애니메이션·인터랙션 교과서](https://motion-brew.com/mcp): 모션·사용자 반응의 구현 예시. 디자인은 와이어프레임 수준의 구조만 참고. 적용 범위는 통합 MD의 `referencePolicy.animationReference` 참조.
 
 ## 출처와 동기화
 
